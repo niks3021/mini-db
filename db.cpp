@@ -52,6 +52,7 @@ int main()
     load(t, file);
 
     std::string line;
+    printHelp();
     while (std::cout << "> " && std::getline(std::cin, line))
     {
         std::istringstream in(line);
